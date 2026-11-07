@@ -2271,6 +2271,10 @@ body.rt-theme-dark .sidebar .author__urls li {
     <div class="rt-scroll-win rt-news-scroll">
     <ul class="rt-timeline">
       <li>
+        <span class="rt-time">2026-11</span>
+        <div class="rt-news-text">One paper was submitted to <strong>CVPR 2027</strong>.</div>
+      </li>
+      <li>
         <span class="rt-time">2026-09</span>
         <div class="rt-news-text">Three papers were submitted to <strong>ICLR 2027</strong>.</div>
       </li>
@@ -2369,6 +2373,15 @@ body.rt-theme-dark .sidebar .author__urls li {
         <ol class="rt-pub-list">
 
           <li class="rt-pub-item">
+            <span class="rt-pub-title">Toward Grounded Self-evolution of Vision-Language Models for Multi-Image Comparison</span>
+            <p class="rt-pub-authors">Zihang Yu*, <strong>Ruitong Liu*&dagger;</strong>, Siyuan Li, Jiaxin Fang, Houlin Cheng, Zhenye Liu, Lai Wei, Wanling Guo, XinZe Yu, Shengchao Chen#</p>
+            <div class="rt-pub-tags">
+              <span class="rt-pub-badge rt-pub-badge--venue">CVPR 2027</span>
+              <span class="rt-pub-badge rt-pub-badge--review">Under Review</span>
+            </div>
+          </li>
+
+          <li class="rt-pub-item">
             <a class="rt-pub-title" href="https://arxiv.org/pdf/2610.14746">BridgeWAM: Bridging Video and Action Experts via Latent Bridge Queries</a>
             <p class="rt-pub-authors">Jiaxin Fang, <strong>Ruitong Liu</strong>, Zeyu Lai, Xingyu Wang, Mingyuan Jia, Pingyue Sheng, Weikang Wan, Mengdi Xu#, Yuxiang Gao#</p>
             <div class="rt-pub-tags">
@@ -2391,15 +2404,6 @@ body.rt-theme-dark .sidebar .author__urls li {
             <p class="rt-pub-authors">Yuqian Gao, Zuowei Zhang, <strong>Ruitong Liu</strong>, Jingyi Kang, Te Sun, Junxi Wang, Youyuan Zhang, Enhao Gu, Zhihao Chen, Siyuan Li#</p>
             <div class="rt-pub-tags">
               <span class="rt-pub-badge rt-pub-badge--venue">AAAI 2027</span>
-              <span class="rt-pub-badge rt-pub-badge--review">Under Review</span>
-            </div>
-          </li>
-
-          <li class="rt-pub-item">
-            <span class="rt-pub-title">Toward Grounded Self-evolution of Vision-Language Models for Multi-Image Comparison</span>
-            <p class="rt-pub-authors">Zihang Yu*, <strong>Ruitong Liu*&dagger;</strong>, Siyuan Li, Jiaxin Fang, Houlin Cheng, Zhenye Liu, Lai Wei, Wanling Guo, XinZe Yu, Shengchao Chen</p>
-            <div class="rt-pub-tags">
-              <span class="rt-pub-badge rt-pub-badge--venue">CVPR 2027</span>
               <span class="rt-pub-badge rt-pub-badge--review">Under Review</span>
             </div>
           </li>

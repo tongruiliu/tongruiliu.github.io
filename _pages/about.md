@@ -2359,7 +2359,7 @@ body.rt-theme-dark .sidebar .author__urls li {
   </div>
 
   <h2 class="rt-section-title rt-reveal" id="section-pubs" data-hud="PAPER.03"><i class="fa fa-book" aria-hidden="true"></i><span class="rt-title-glitch" data-text="Publications">Publications</span></h2>
-  <p class="rt-note"><strong>*</strong>: <span class="rt-note-term">co-first authors</span>. &nbsp;<strong>#</strong>: <span class="rt-note-term">corresponding author</span>.</p>
+  <p class="rt-note"><strong>*</strong>: <span class="rt-note-term">co-first authors</span>. &nbsp;<strong>#</strong>: <span class="rt-note-term">corresponding author</span>. &nbsp;<strong>&dagger;</strong>: <span class="rt-note-term">project leader</span>.</p>
   <div class="rt-pubs-zone rt-tag-card rt-tag-pad rt-reveal">
     <span class="rt-corner-tag rt-corner-tag--blue">publications</span>
     <div class="rt-pub-years rt-scroll-win">
@@ -2378,7 +2378,7 @@ body.rt-theme-dark .sidebar .author__urls li {
           </li>
 
           <li class="rt-pub-item">
-            <span class="rt-pub-title">Reap: Uncovering Monte-carlo proof search with lightweight model</span>
+            <a class="rt-pub-title" href="https://arxiv.org/abs/2611.02678">Reap: Uncovering Monte-carlo proof search with lightweight model</a>
             <p class="rt-pub-authors">Yutong Wang, Xuanzhi Ren, Tianyi Xu, <strong>Ruitong Liu</strong>, jd xu, Peihao Wu, Bryan Dai, Bin Dong</p>
             <div class="rt-pub-tags">
               <span class="rt-pub-badge rt-pub-badge--venue">ICLR 2027</span>
@@ -2391,6 +2391,15 @@ body.rt-theme-dark .sidebar .author__urls li {
             <p class="rt-pub-authors">Yuqian Gao, Zuowei Zhang, <strong>Ruitong Liu</strong>, Jingyi Kang, Te Sun, Junxi Wang, Youyuan Zhang, Enhao Gu, Zhihao Chen, Siyuan Li#</p>
             <div class="rt-pub-tags">
               <span class="rt-pub-badge rt-pub-badge--venue">AAAI 2027</span>
+              <span class="rt-pub-badge rt-pub-badge--review">Under Review</span>
+            </div>
+          </li>
+
+          <li class="rt-pub-item">
+            <span class="rt-pub-title">Toward Grounded Self-evolution of Vision-Language Models for Multi-Image Comparison</span>
+            <p class="rt-pub-authors">Zihang Yu*, <strong>Ruitong Liu*&dagger;</strong>, Siyuan Li, Jiaxin Fang, Houlin Cheng, Zhenye Liu, Lai Wei, Wanling Guo, XinZe Yu, Shengchao Chen</p>
+            <div class="rt-pub-tags">
+              <span class="rt-pub-badge rt-pub-badge--venue">CVPR 2027</span>
               <span class="rt-pub-badge rt-pub-badge--review">Under Review</span>
             </div>
           </li>

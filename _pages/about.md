@@ -2279,6 +2279,10 @@ body.rt-theme-dark .sidebar .author__urls li {
         <div class="rt-news-text">Three papers were submitted to <strong>ICLR 2027</strong>.</div>
       </li>
       <li>
+        <span class="rt-time">2026-08</span>
+        <div class="rt-news-text">🏆 Our team's specialized Prover achieved <strong>IMO Gold Medal</strong>-level performance, officially verified at <strong>IMO 2026</strong>!</div>
+      </li>
+      <li>
         <span class="rt-time">2026-07</span>
         <div class="rt-news-text">Two papers were submitted to <strong>AAAI 2027</strong>.</div>
       </li>

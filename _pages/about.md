@@ -2271,20 +2271,12 @@ body.rt-theme-dark .sidebar .author__urls li {
     <div class="rt-scroll-win rt-news-scroll">
     <ul class="rt-timeline">
       <li>
-        <span class="rt-time">2026-11</span>
-        <div class="rt-news-text">One paper was submitted to <strong>CVPR 2027</strong>.</div>
-      </li>
-      <li>
-        <span class="rt-time">2026-09</span>
+        <span class="rt-time">2026-12</span>
         <div class="rt-news-text">Three papers were submitted to <strong>ICLR 2027</strong>.</div>
       </li>
       <li>
         <span class="rt-time">2026-08</span>
         <div class="rt-news-text">🏆 Our team's specialized Prover achieved <strong>IMO Gold Medal</strong>-level performance, officially verified at <strong>IMO 2026</strong>!</div>
-      </li>
-      <li>
-        <span class="rt-time">2026-07</span>
-        <div class="rt-news-text">Two papers were submitted to <strong>AAAI 2027</strong>.</div>
       </li>
       <li>
         <span class="rt-time">2026-07</span>
@@ -2377,38 +2369,27 @@ body.rt-theme-dark .sidebar .author__urls li {
         <ol class="rt-pub-list">
 
           <li class="rt-pub-item">
-            <span class="rt-pub-title">Toward Grounded Self-evolution of Vision-Language Models for Multi-Image Comparison</span>
-            <p class="rt-pub-authors">Zihang Yu*, <strong>Ruitong Liu*&dagger;</strong>, Siyuan Li, Jiaxin Fang, Houlin Cheng, Zhenye Liu, Lai Wei, Wanling Guo, XinZe Yu, Shengchao Chen#</p>
-            <div class="rt-pub-tags">
-              <span class="rt-pub-badge rt-pub-badge--venue">CVPR 2027</span>
-              <span class="rt-pub-badge rt-pub-badge--review">Under Review</span>
-            </div>
-          </li>
-
-          <li class="rt-pub-item">
             <a class="rt-pub-title" href="https://arxiv.org/pdf/2610.14746">BridgeWAM: Bridging Video and Action Experts via Latent Bridge Queries</a>
-            <p class="rt-pub-authors">Jiaxin Fang, <strong>Ruitong Liu</strong>, Zeyu Lai, Xingyu Wang, Mingyuan Jia, Pingyue Sheng, Weikang Wan, Mengdi Xu#, Yuxiang Gao#</p>
+            <p class="rt-pub-authors"><strong>Second Author</strong></p>
             <div class="rt-pub-tags">
               <span class="rt-pub-badge rt-pub-badge--venue">ICLR 2027</span>
-              <span class="rt-pub-badge rt-pub-badge--review">Under Review</span>
+              <span class="rt-pub-badge rt-pub-badge--accepted">Accepted</span>
             </div>
           </li>
 
           <li class="rt-pub-item">
             <a class="rt-pub-title" href="https://arxiv.org/abs/2611.02678">Reap: Uncovering Monte-carlo proof search with lightweight model</a>
-            <p class="rt-pub-authors">Yutong Wang, Xuanzhi Ren, Tianyi Xu, <strong>Ruitong Liu</strong>, jd xu, Peihao Wu, Bryan Dai, Bin Dong</p>
             <div class="rt-pub-tags">
               <span class="rt-pub-badge rt-pub-badge--venue">ICLR 2027</span>
-              <span class="rt-pub-badge rt-pub-badge--review">Under Review</span>
+              <span class="rt-pub-badge rt-pub-badge--accepted">Accepted</span>
             </div>
           </li>
 
           <li class="rt-pub-item">
-            <span class="rt-pub-title">From Prediction to Evidence: Authority-Aware Reasoning for Open-World Question Answering over Knowledge Graphs</span>
-            <p class="rt-pub-authors">Yuqian Gao, Zuowei Zhang, <strong>Ruitong Liu</strong>, Jingyi Kang, Te Sun, Junxi Wang, Youyuan Zhang, Enhao Gu, Zhihao Chen, Siyuan Li#</p>
+            <span class="rt-pub-title">ACE: Lifting Data Attribution from Samples to Clusters via Intrinsic Gradient Similarity</span>
             <div class="rt-pub-tags">
-              <span class="rt-pub-badge rt-pub-badge--venue">AAAI 2027</span>
-              <span class="rt-pub-badge rt-pub-badge--review">Under Review</span>
+              <span class="rt-pub-badge rt-pub-badge--venue">ICLR 2027</span>
+              <span class="rt-pub-badge rt-pub-badge--accepted">Accepted</span>
             </div>
           </li>
 
@@ -2421,7 +2402,7 @@ body.rt-theme-dark .sidebar .author__urls li {
 
           <li class="rt-pub-item">
             <a class="rt-pub-title" href="https://openreview.net/forum?id=y2cvGUIjjT&referrer=%5Bthe%20profile%20of%20Ruitong%20Liu%5D(%2Fprofile%3Fid%3D~Ruitong_Liu4)">Evolving Beyond Snapshots: Harmonizing Structure and Sequence via Entity State Tuning for Temporal Knowledge Graph Forecasting</a>
-            <p class="rt-pub-authors">Siyuan Li#*, Yunjia Wu*, yiyong xiao*, Huang Pingyang, Peize Li, <strong>Ruitong Liu#</strong>, Yan Wen, Te Sun</p>
+            <p class="rt-pub-authors"><strong>Corresponding Author</strong></p>
             <div class="rt-pub-tags">
               <span class="rt-pub-badge rt-pub-badge--venue">ACL 2026 Main</span>
               <span class="rt-pub-badge rt-pub-badge--accepted">Accepted</span>
@@ -2430,7 +2411,6 @@ body.rt-theme-dark .sidebar .author__urls li {
           
           <li class="rt-pub-item">
             <a class="rt-pub-title" href="https://openreview.net/forum?id=GUlV71sobA&referrer=%5Bthe%20profile%20of%20Ruitong%20Liu%5D(%2Fprofile%3Fid%3D~Ruitong_Liu4)">Rethinking Text-to-SQL: Dynamic Multi-turn SQL Interaction for Real-world Database Exploration</a>
-            <p class="rt-pub-authors">Linzhuang Sun*, Tianyu Guo*, Hao Liang*, <strong>Ruitong Liu</strong>, Yuying Li, Qifeng Cai, Jingxuan Wei, Yuchen Wu, Bihui Yu, Xiangxiang Zhang, Wentao Zhang#, Bin CUI#</p>
             <div class="rt-pub-tags">
               <span class="rt-pub-badge rt-pub-badge--venue">ACL 2026 Findings</span>
               <span class="rt-pub-badge rt-pub-badge--accepted">Accepted</span>
@@ -2439,7 +2419,7 @@ body.rt-theme-dark .sidebar .author__urls li {
 
           <li class="rt-pub-item">
             <a class="rt-pub-title" href="https://openreview.net/forum?id=zltUzE2TGX&referrer=%5Bthe%20profile%20of%20Ruitong%20Liu%5D(%2Fprofile%3Fid%3D~Ruitong_Liu4)">Guided Verifier: Collaborative Multimodal Reasoning via Dynamic Process Supervision</a>
-            <p class="rt-pub-authors">Lingzhuang Sun*, <strong>Ruitong Liu*</strong>, Yuxia Zhu*, Xiaohan Xu, Jingxuan Wei, Xiangxiang Zhang, Bihui Yu, Wentao Zhang#</p>
+            <p class="rt-pub-authors"><strong>Co-first Author</strong></p>
             <div class="rt-pub-tags">
               <span class="rt-pub-badge rt-pub-badge--venue">ACMMM 2026</span>
               <span class="rt-pub-badge rt-pub-badge--accepted">Accepted</span>
@@ -2448,7 +2428,7 @@ body.rt-theme-dark .sidebar .author__urls li {
 
           <li class="rt-pub-item">
             <a class="rt-pub-title" href="https://openreview.net/forum?id=J9Cb7BhwrD&referrer=%5Bthe%20profile%20of%20Ruitong%20Liu%5D(%2Fprofile%3Fid%3D~Ruitong_Liu4)">Canvas-of-Thought: Grounding Reasoning via Mutable Structured States</a>
-            <p class="rt-pub-authors">Lingzhuang Sun*, Yuxia Zhu*, <strong>Ruitong Liu*</strong>, Hao Liang, Zheng Sun, Caijun Jia, Honghao He, Yuchen Wu, Siyuan Li, Jingxuan Wei, Xiangxiang Zhang, Bihui Yu, Wentao Zhang#</p>
+            <p class="rt-pub-authors"><strong>Co-first Author</strong></p>
             <div class="rt-pub-tags">
               <span class="rt-pub-badge rt-pub-badge--venue">ACMMM 2026</span>
               <span class="rt-pub-badge rt-pub-badge--accepted">Accepted</span>
@@ -2457,7 +2437,7 @@ body.rt-theme-dark .sidebar .author__urls li {
 
           <li class="rt-pub-item">
             <a class="rt-pub-title" href="https://link.springer.com/article/10.1007/s11390-026-5948-8">Data Preparation for Large Language Models: A Survey</a>
-            <p class="rt-pub-authors">Hao Liang, Zhen Hao Wong, <strong>Ruitong Liu</strong>, Yuhan Wang, Meiyi Qiang, Zhengyang Zhao, Chengyu Shen, Conghui He#, Wentao Zhang#, Bin Cui#</p>
+            <p class="rt-pub-authors"><strong>Survey</strong></p>
             <div class="rt-pub-tags">
               <span class="rt-pub-badge rt-pub-badge--venue">JCST 40th Anniversary Special Issue</span>
               <span class="rt-pub-badge rt-pub-badge--accepted">Accepted</span>
@@ -2466,7 +2446,7 @@ body.rt-theme-dark .sidebar .author__urls li {
 
           <li class="rt-pub-item">
             <a class="rt-pub-title" href="https://arxiv.org/pdf/2510.08966">Semantic-Condition Tuning: Fusing Graph Context with Large Language Models for Knowledge Graph Completion</a>
-            <p class="rt-pub-authors"><strong>Ruitong Liu</strong>, Yan Wen, Te Sun, Yunjia Wu, Pingyang Huang, Zihang Yu, Siyuan Li</p>
+            <p class="rt-pub-authors"><strong>First Author</strong></p>
             <div class="rt-pub-tags">
               <span class="rt-pub-badge rt-pub-badge--review">Under Review</span>
             </div>
@@ -2474,7 +2454,7 @@ body.rt-theme-dark .sidebar .author__urls li {
 
           <li class="rt-pub-item">
             <a class="rt-pub-title" href="https://arxiv.org/pdf/2506.23137">Flow-Modulated Scoring for Semantic-Aware Knowledge Graph Completion</a>
-            <p class="rt-pub-authors">Siyuan Li, <strong>Ruitong Liu</strong>, Yan Wen, Te Sun, Andi Zhang, Yanbiao Ma#, Xiaoshuai Hao#</p>
+            <p class="rt-pub-authors"><strong>Second Author</strong></p>
             <div class="rt-pub-tags">
               <span class="rt-pub-badge rt-pub-badge--venue">TPAMI</span>
               <span class="rt-pub-badge rt-pub-badge--review">Under Review</span>
@@ -2483,7 +2463,7 @@ body.rt-theme-dark .sidebar .author__urls li {
 
           <li class="rt-pub-item">
             <a class="rt-pub-title" href="https://arxiv.org/abs/2607.01978">Multimodal Knowledge Edit-Scoped Generalization for Online Recursive MLLM Editing</a>
-            <p class="rt-pub-authors">Siyuan Li, Youyuan Zhang, <strong>Ruitong Liu</strong>, Junxi Wang, Jing Li#</p>
+            <p class="rt-pub-authors"><strong>Third Author</strong></p>
             <div class="rt-pub-tags">
               <span class="rt-pub-badge rt-pub-badge--venue">TPAMI</span>
               <span class="rt-pub-badge rt-pub-badge--review">Under Review</span>
